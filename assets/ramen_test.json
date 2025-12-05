@@ -1,0 +1,353 @@
+{
+  "version": "1.0.0",
+  "testInfo": {
+    "id": "ramen_persona",
+    "title": "나의 숨겨진 라면 페르소나",
+    "icon": "🍜",
+    "thumbnail": "assets/images/ramen_thumb.png",
+    "description": "당신의 라면 취향으로 알아보는 진짜 성격",
+    "questionCount": 6,
+    "adPositions": [3]
+  },
+  
+  "questions": [
+    {
+      "id": "q1",
+      "text": "라면 끓일 때 물의 양은?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "설명서대로 정확히 550ml",
+          "tags": {
+            "perfectionist": 3,
+            "systematic": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "대충 눈대중으로",
+          "tags": {
+            "flexible": 3,
+            "intuitive": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "물 많이, 국물 파티",
+          "tags": {
+            "comfort": 3,
+            "generous": 1
+          }
+        },
+        {
+          "id": "d",
+          "text": "적게 넣고 꾸덕하게",
+          "tags": {
+            "intense": 3,
+            "adventurous": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "면 넣는 타이밍은?",
+      "weight": 1.5,
+      "answers": [
+        {
+          "id": "a",
+          "text": "물이 완전히 끓을 때까지 대기",
+          "tags": {
+            "patient": 3,
+            "systematic": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "물 끓기 시작하면 바로",
+          "tags": {
+            "efficient": 3,
+            "practical": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "찬물부터 같이 시작",
+          "tags": {
+            "adventurous": 3,
+            "rebellious": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "스프 투입 순서는?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "면 넣기 전에 미리",
+          "tags": {
+            "planner": 3,
+            "systematic": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "면이랑 동시에",
+          "tags": {
+            "efficient": 3,
+            "balanced": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "다 익고 마지막에",
+          "tags": {
+            "flexible": 2,
+            "intuitive": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "중간에 맛보고 조절",
+          "tags": {
+            "gourmet": 3,
+            "perfectionist": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "라면에 추가 토핑은?",
+      "weight": 1.2,
+      "answers": [
+        {
+          "id": "a",
+          "text": "계란은 필수, 파도 추가",
+          "tags": {
+            "traditional": 3,
+            "comfort": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "치즈, 떡, 만두까지 풀세팅",
+          "tags": {
+            "generous": 3,
+            "gourmet": 2,
+            "adventurous": 1
+          }
+        },
+        {
+          "id": "c",
+          "text": "깔끔하게 그냥",
+          "tags": {
+            "minimalist": 3,
+            "practical": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "냉장고 털이, 있는 건 다",
+          "tags": {
+            "creative": 3,
+            "flexible": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "라면 먹는 시간대는?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "야식은 라면이지 (밤 10시 이후)",
+          "tags": {
+            "nightowl": 3,
+            "comfort": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "점심 대용으로",
+          "tags": {
+            "practical": 3,
+            "efficient": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "주말 브런치로",
+          "tags": {
+            "leisurely": 3,
+            "gourmet": 1
+          }
+        },
+        {
+          "id": "d",
+          "text": "시간 상관없이 땡길 때",
+          "tags": {
+            "spontaneous": 3,
+            "flexible": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "라면 먹으면서 뭐 해?",
+      "weight": 2.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "유튜브나 넷플릭스 필수",
+          "tags": {
+            "multitasker": 3,
+            "comfort": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "라면에만 집중, 후루룩 소리도 즐김",
+          "tags": {
+            "gourmet": 3,
+            "mindful": 2,
+            "traditional": 1
+          }
+        },
+        {
+          "id": "c",
+          "text": "친구나 가족과 수다",
+          "tags": {
+            "social": 3,
+            "generous": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "뭐든 하면서, 일할 때도 먹음",
+          "tags": {
+            "efficient": 3,
+            "practical": 2
+          }
+        }
+      ]
+    }
+  ],
+  
+  "resultTypes": [
+    {
+      "id": "perfectionist_chef",
+      "title": "라면 과학자 연구원형",
+      "shortTitle": "라면 과학자",
+      "description": "라면은 과학이다! 물의 온도, 면의 익힘 정도, 스프의 용해도까지 모든 것을 계산하는 당신. 친구들이 당신의 라면을 먹으면 '역시 너가 끓인 게 제일 맛있어'라고 감탄합니다.",
+      "image": "assets/images/result_scientist.png",
+      "primaryTags": ["perfectionist", "systematic", "gourmet"],
+      "requiredScore": 15,
+      "traits": [
+        "타이머는 필수템",
+        "물 온도 100도 확인",
+        "황금 레시피 보유자",
+        "면발 익힘 정도 초 단위 체크"
+      ],
+      "shareMessage": "나는 라면계의 아인슈타인! 🧪🍜 정확한 계량과 타이밍으로 완벽한 라면을 만듭니다"
+    },
+    {
+      "id": "comfort_healing",
+      "title": "힐링 라면 테라피스트형",
+      "shortTitle": "힐링 라면",
+      "description": "라면은 마음의 위로! 지친 하루의 끝, 따뜻한 라면 한 그릇으로 스스로를 토닥이는 당신. 푹 끓인 국물에 마음까지 따뜻해집니다.",
+      "image": "assets/images/result_healing.png",
+      "primaryTags": ["comfort", "generous", "nightowl"],
+      "requiredScore": 12,
+      "traits": [
+        "국물은 많을수록 좋아",
+        "야식 라면 전문가",
+        "라면 먹방 애청자",
+        "혼자만의 힐링 타임"
+      ],
+      "shareMessage": "나는 라면으로 힐링하는 테라피스트! 🌙🍜 따뜻한 국물 한 모금에 피로가 녹아요"
+    },
+    {
+      "id": "creative_artist",
+      "title": "라면 창작 예술가형",
+      "shortTitle": "창작 예술가",
+      "description": "라면은 나의 캔버스! 매번 다른 토핑, 새로운 조합으로 자신만의 라면을 창조하는 당신. 냉장고를 열면 무한한 가능성이 보입니다.",
+      "image": "assets/images/result_artist.png",
+      "primaryTags": ["creative", "adventurous", "flexible"],
+      "requiredScore": 13,
+      "traits": [
+        "토핑 조합의 마술사",
+        "신메뉴 개발자",
+        "냉장고 털이 전문",
+        "라면 + α = ∞"
+      ],
+      "shareMessage": "나는 라면계의 피카소! 🎨🍜 매번 새로운 작품을 창조합니다"
+    },
+    {
+      "id": "speedy_efficiency",
+      "title": "초스피드 효율왕형",
+      "shortTitle": "효율왕",
+      "description": "시간은 금이다! 최소한의 시간으로 최대의 만족을 추구하는 당신. 3분이면 충분하고, 그 이상은 낭비입니다.",
+      "image": "assets/images/result_speedy.png",
+      "primaryTags": ["efficient", "practical", "minimalist"],
+      "requiredScore": 11,
+      "traits": [
+        "3분 컷 마스터",
+        "원 팟 원 디쉬",
+        "냄비 뚜껑으로 먹기",
+        "설거지 최소화"
+      ],
+      "shareMessage": "나는 라면계의 플래시! ⚡🍜 3분이면 충분합니다"
+    },
+    {
+      "id": "social_party",
+      "title": "파티 라면 인플루언서형",
+      "shortTitle": "파티 라면",
+      "description": "라면은 함께 먹어야 제맛! 항상 2개 이상 끓이고, 다 같이 후루룩 소리내며 먹는 것이 행복한 당신. 당신이 끓이는 라면은 파티의 시작입니다.",
+      "image": "assets/images/result_party.png",
+      "primaryTags": ["social", "generous", "multitasker"],
+      "requiredScore": 10,
+      "traits": [
+        "대용량 냄비 보유",
+        "단체 주문 담당",
+        "라면 파티 주최자",
+        "나눔의 미학"
+      ],
+      "shareMessage": "나는 라면계의 파티 플래너! 🎉🍜 함께 먹으면 더 맛있어요"
+    }
+  ],
+  
+  "tagDefinitions": {
+    "perfectionist": "완벽주의",
+    "systematic": "체계적",
+    "flexible": "유연함",
+    "intuitive": "직관적",
+    "generous": "대범함",
+    "comfort": "편안함",
+    "intense": "진한맛선호",
+    "adventurous": "모험적",
+    "patient": "인내심",
+    "efficient": "효율적",
+    "practical": "실용적",
+    "rebellious": "독특함",
+    "planner": "계획적",
+    "balanced": "균형잡힌",
+    "gourmet": "미식가",
+    "traditional": "전통적",
+    "minimalist": "미니멀",
+    "creative": "창의적",
+    "nightowl": "야행성",
+    "spontaneous": "즉흥적",
+    "leisurely": "여유로운",
+    "multitasker": "멀티태스킹",
+    "mindful": "집중형",
+    "social": "사교적"
+  }
+}

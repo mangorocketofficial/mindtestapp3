@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash($null)",
+      "Bash(flutter pub get:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

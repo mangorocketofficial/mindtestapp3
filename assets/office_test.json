@@ -1,0 +1,399 @@
+{
+  "version": "1.0.0",
+  "testInfo": {
+    "id": "office_animal",
+    "title": "회사에서 나는 어떤 동물?",
+    "icon": "💼",
+    "thumbnail": "assets/images/office_thumb.png",
+    "description": "직장에서의 당신은 어떤 동물일까요?",
+    "questionCount": 6,
+    "adPositions": [3]
+  },
+  
+  "questions": [
+    {
+      "id": "q1",
+      "text": "월요일 아침 출근길, 내 모습은?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "주말이 너무 짧아... 좀비모드",
+          "tags": {
+            "relaxed": 3,
+            "worklife": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "이번 주 할 일 머릿속 정리 중",
+          "tags": {
+            "organized": 3,
+            "proactive": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "벌써 신나서 일하고 싶어!",
+          "tags": {
+            "passionate": 3,
+            "energetic": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "그냥 평소처럼, 무념무상",
+          "tags": {
+            "steady": 3,
+            "neutral": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "회의 시간에 나는 주로?",
+      "weight": 1.5,
+      "answers": [
+        {
+          "id": "a",
+          "text": "적극적으로 의견 제시하고 주도",
+          "tags": {
+            "leadership": 3,
+            "assertive": 2,
+            "confident": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "꼼꼼히 기록하며 경청",
+          "tags": {
+            "supportive": 3,
+            "detail": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "필요할 때만 핵심 포인트 언급",
+          "tags": {
+            "strategic": 3,
+            "efficient": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "조용히 있다가 회의록 정리",
+          "tags": {
+            "observer": 3,
+            "responsible": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "점심 메뉴 정할 때 나는?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "오늘은 여기! 내가 정한다",
+          "tags": {
+            "decisive": 3,
+            "leadership": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "다 좋아요~ 아무거나~",
+          "tags": {
+            "flexible": 3,
+            "easygoing": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "여러 옵션 제시하고 투표 진행",
+          "tags": {
+            "diplomatic": 3,
+            "fair": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "혼밥이 최고, 각자 알아서",
+          "tags": {
+            "independent": 3,
+            "solitary": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "갑자기 급한 일이 떨어졌을 때?",
+      "weight": 2.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "당장 달려들어 처리 시작",
+          "tags": {
+            "responsive": 3,
+            "action": 2,
+            "dedicated": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "우선순위 따져보고 일정 조정",
+          "tags": {
+            "strategic": 3,
+            "organized": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "팀원들과 분담 방법 논의",
+          "tags": {
+            "collaborative": 3,
+            "teamwork": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "속으로 한숨, 겉으론 쿨하게",
+          "tags": {
+            "composed": 3,
+            "professional": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "야근해야 할 때 내 반응은?",
+      "weight": 1.5,
+      "answers": [
+        {
+          "id": "a",
+          "text": "어차피 할 일, 빨리 끝내자!",
+          "tags": {
+            "positive": 3,
+            "efficient": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "야근수당 계산기 ON",
+          "tags": {
+            "practical": 3,
+            "calculative": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "팀원들 같이 남으면 든든",
+          "tags": {
+            "loyal": 3,
+            "teamwork": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "최대한 미루다가 막판 스퍼트",
+          "tags": {
+            "procrastinator": 3,
+            "pressure": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "회식 자리에서 나는?",
+      "weight": 2.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "분위기 메이커, 건배사 담당",
+          "tags": {
+            "social": 3,
+            "entertaining": 2,
+            "charismatic": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "적당히 먹고 1차만 참석",
+          "tags": {
+            "balanced": 3,
+            "boundary": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "막내들 챙기는 든든한 선배",
+          "tags": {
+            "nurturing": 3,
+            "caring": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "구석에서 조용히 관찰",
+          "tags": {
+            "introverted": 3,
+            "observer": 2
+          }
+        }
+      ]
+    }
+  ],
+  
+  "resultTypes": [
+    {
+      "id": "lion_leader",
+      "title": "카리스마 사자형",
+      "shortTitle": "사자형",
+      "description": "타고난 리더십으로 팀을 이끄는 당신! 회의실의 왕으로 불리며, 중요한 결정의 순간마다 모두가 당신을 바라봅니다. 추진력과 결단력으로 프로젝트를 성공으로 이끕니다.",
+      "image": "assets/images/result_lion.png",
+      "primaryTags": ["leadership", "assertive", "confident", "decisive"],
+      "requiredScore": 15,
+      "traits": [
+        "회의실의 왕",
+        "결단력 있는 의사결정",
+        "팀원들의 든든한 버팀목",
+        "위기 상황 해결사"
+      ],
+      "shareMessage": "나는 회사의 사자왕! 🦁 리더십과 카리스마로 팀을 이끕니다"
+    },
+    {
+      "id": "fox_strategist",
+      "title": "영리한 여우형",
+      "shortTitle": "여우형",
+      "description": "눈치 빠르고 영리하게 처세하는 당신! 상황 판단이 빠르고 유연하게 대처하는 능력으로 어떤 부서에서도 인정받습니다. 정치력과 업무력을 겸비한 만능 플레이어입니다.",
+      "image": "assets/images/result_fox.png",
+      "primaryTags": ["strategic", "diplomatic", "flexible", "efficient"],
+      "requiredScore": 14,
+      "traits": [
+        "눈치 100단",
+        "상황별 완벽 대처",
+        "네트워킹의 달인",
+        "스마트 워커"
+      ],
+      "shareMessage": "나는 회사의 영리한 여우! 🦊 유연한 처세술로 살아남습니다"
+    },
+    {
+      "id": "dog_loyalist",
+      "title": "충성스런 리트리버형",
+      "shortTitle": "리트리버형",
+      "description": "팀의 분위기 메이커이자 든든한 동료! 항상 긍정적이고 성실한 자세로 모두에게 신뢰받는 당신. 야근도 회식도 함께하는 진정한 팀플레이어입니다.",
+      "image": "assets/images/result_dog.png",
+      "primaryTags": ["loyal", "teamwork", "positive", "dedicated"],
+      "requiredScore": 13,
+      "traits": [
+        "팀워크의 화신",
+        "언제나 긍정 에너지",
+        "막내부터 부장까지 모두의 친구",
+        "회사 충성도 200%"
+      ],
+      "shareMessage": "나는 회사의 골든 리트리버! 🐕 충성심과 팀워크로 빛납니다"
+    },
+    {
+      "id": "owl_analyst",
+      "title": "지혜로운 올빼미형",
+      "shortTitle": "올빼미형",
+      "description": "조용하지만 핵심을 꿰뚫는 당신! 꼼꼼한 분석과 날카로운 통찰력으로 팀의 브레인 역할을 담당합니다. 야근할 때 가장 집중력이 높아지는 타입입니다.",
+      "image": "assets/images/result_owl_office.png",
+      "primaryTags": ["observer", "detail", "strategic", "introverted"],
+      "requiredScore": 12,
+      "traits": [
+        "데이터 분석의 달인",
+        "조용한 관찰자",
+        "심야 집중력 MAX",
+        "숨은 브레인"
+      ],
+      "shareMessage": "나는 회사의 지혜로운 올빼미! 🦉 날카로운 통찰력을 가졌습니다"
+    },
+    {
+      "id": "sloth_balancer",
+      "title": "느긋한 나무늘보형",
+      "shortTitle": "나무늘보형",
+      "description": "워라밸의 신! 일은 일, 삶은 삶으로 철저히 구분하는 당신. 효율적으로 일하고 정시 퇴근하는 스마트한 직장인입니다. 야근? 그게 뭔가요?",
+      "image": "assets/images/result_sloth.png",
+      "primaryTags": ["worklife", "relaxed", "boundary", "balanced"],
+      "requiredScore": 11,
+      "traits": [
+        "칼퇴근의 달인",
+        "워라밸 지킴이",
+        "에너지 절약 모드",
+        "느려도 정확하게"
+      ],
+      "shareMessage": "나는 회사의 나무늘보! 🦥 워라밸을 지키며 일합니다"
+    },
+    {
+      "id": "octopus_multitasker",
+      "title": "만능 문어형",
+      "shortTitle": "문어형",
+      "description": "이것도 저것도 다 하는 멀티 플레이어! 여러 프로젝트를 동시에 처리하는 능력자입니다. 8개의 팔로 모든 일을 해결하는 것처럼 보이는 당신은 회사의 만능 해결사입니다.",
+      "image": "assets/images/result_octopus.png",
+      "primaryTags": ["responsive", "organized", "collaborative", "efficient"],
+      "requiredScore": 10,
+      "traits": [
+        "멀티태스킹 전문가",
+        "일당백 능력자",
+        "부서 이동 베테랑",
+        "만능 해결사"
+      ],
+      "shareMessage": "나는 회사의 문어! 🐙 8개의 팔로 모든 일을 해냅니다"
+    }
+  ],
+  
+  "tagDefinitions": {
+    "relaxed": "여유로운",
+    "worklife": "워라밸",
+    "organized": "체계적",
+    "proactive": "적극적",
+    "passionate": "열정적",
+    "energetic": "활발한",
+    "steady": "꾸준한",
+    "neutral": "중립적",
+    "leadership": "리더십",
+    "assertive": "단호한",
+    "confident": "자신감",
+    "supportive": "지원하는",
+    "detail": "세심한",
+    "strategic": "전략적",
+    "efficient": "효율적",
+    "observer": "관찰자",
+    "responsible": "책임감",
+    "decisive": "결단력",
+    "flexible": "유연한",
+    "easygoing": "태평한",
+    "diplomatic": "외교적",
+    "fair": "공정한",
+    "independent": "독립적",
+    "solitary": "혼자서",
+    "responsive": "반응적",
+    "action": "행동파",
+    "dedicated": "헌신적",
+    "collaborative": "협력적",
+    "teamwork": "팀워크",
+    "composed": "침착한",
+    "professional": "프로",
+    "positive": "긍정적",
+    "practical": "실용적",
+    "calculative": "계산적",
+    "loyal": "충성스러운",
+    "procrastinator": "미루는",
+    "pressure": "압박형",
+    "social": "사교적",
+    "entertaining": "재미있는",
+    "charismatic": "카리스마",
+    "balanced": "균형잡힌",
+    "boundary": "경계설정",
+    "nurturing": "돌보는",
+    "caring": "배려심",
+    "introverted": "내향적"
+  }
+}

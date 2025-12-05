@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "899281901232",
+    "project_id": "mindtestapp3",
+    "storage_bucket": "mindtestapp3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:899281901232:android:9487654bd5002db526cd75",
+        "android_client_info": {
+          "package_name": "com.mangorocket.mind_test_app3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMOI7h5MRDgKF66tydlUg6Ape4r494s_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

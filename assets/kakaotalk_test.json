@@ -1,0 +1,396 @@
+{
+  "version": "1.0.0",
+  "testInfo": {
+    "id": "kakaotalk_type",
+    "title": "카톡으로 보는 나의 관계 유형",
+    "icon": "💬",
+    "thumbnail": "assets/images/kakao_thumb.png",
+    "description": "카톡 습관으로 알아보는 당신의 진짜 관계 스타일",
+    "questionCount": 6,
+    "adPositions": [3]
+  },
+  
+  "questions": [
+    {
+      "id": "q1",
+      "text": "카톡 알림 왔을 때 나는?",
+      "weight": 2.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "1초 만에 확인, 바로 답장",
+          "tags": {
+            "responsive": 3,
+            "eager": 2,
+            "loyal": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "일단 확인, 답장은 나중에",
+          "tags": {
+            "selective": 3,
+            "independent": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "알림 쌓아두고 한번에 처리",
+          "tags": {
+            "organized": 3,
+            "efficient": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "중요한 사람만 즉시 확인",
+          "tags": {
+            "prioritizing": 3,
+            "selective": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "단톡방에서 내 포지션은?",
+      "weight": 1.5,
+      "answers": [
+        {
+          "id": "a",
+          "text": "대화 주도하는 MC",
+          "tags": {
+            "leader": 3,
+            "energetic": 2,
+            "social": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "이모티콘 리액션 장인",
+          "tags": {
+            "supportive": 3,
+            "harmonizer": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "읽기만 하는 관찰자",
+          "tags": {
+            "observer": 3,
+            "independent": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "TMI 공유하는 수다쟁이",
+          "tags": {
+            "expressive": 3,
+            "open": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "이모티콘 사용 스타일은?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "ㅋㅋㅋㅋㅋㅋ 도배",
+          "tags": {
+            "enthusiastic": 3,
+            "friendly": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "유료 이모티콘 부자",
+          "tags": {
+            "expressive": 3,
+            "trendy": 2,
+            "generous": 1
+          }
+        },
+        {
+          "id": "c",
+          "text": "기본 이모티콘만 가끔",
+          "tags": {
+            "minimalist": 3,
+            "reserved": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "상황별 적절한 짤 활용",
+          "tags": {
+            "witty": 3,
+            "creative": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "프로필 관리 스타일은?",
+      "weight": 1.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "셀카 자주 바꿈, 상메도 수시로",
+          "tags": {
+            "expressive": 3,
+            "social": 2
+          }
+        },
+        {
+          "id": "b",
+          "text": "기본 프로필, 상메 비움",
+          "tags": {
+            "private": 3,
+            "minimalist": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "의미있는 사진, 명언 상메",
+          "tags": {
+            "thoughtful": 3,
+            "deep": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "재밌는 짤이나 캐릭터",
+          "tags": {
+            "playful": 3,
+            "humorous": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "'ㅇㅇ' 이런 답장 받으면?",
+      "weight": 1.2,
+      "answers": [
+        {
+          "id": "a",
+          "text": "혹시 화났나? 바로 전화",
+          "tags": {
+            "sensitive": 3,
+            "caring": 2,
+            "anxious": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "그렇구나~ 하고 대화 종료",
+          "tags": {
+            "independent": 3,
+            "cool": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "나도 ㅇㅇ 하고 맞받아침",
+          "tags": {
+            "matching": 3,
+            "adaptive": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "재밌는 이모티콘으로 분위기 전환",
+          "tags": {
+            "positive": 3,
+            "harmonizer": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "카톡 정리 스타일은?",
+      "weight": 2.0,
+      "answers": [
+        {
+          "id": "a",
+          "text": "알림 빨간 점 못 참아, 바로바로 정리",
+          "tags": {
+            "organized": 3,
+            "responsive": 2,
+            "neat": 1
+          }
+        },
+        {
+          "id": "b",
+          "text": "999+ 는 기본, 신경 안 씀",
+          "tags": {
+            "independent": 3,
+            "relaxed": 2
+          }
+        },
+        {
+          "id": "c",
+          "text": "중요한 채팅방만 상단 고정",
+          "tags": {
+            "prioritizing": 3,
+            "practical": 2
+          }
+        },
+        {
+          "id": "d",
+          "text": "주기적으로 대화방 나가기 정리",
+          "tags": {
+            "selective": 3,
+            "boundary": 2
+          }
+        }
+      ]
+    }
+  ],
+  
+  "resultTypes": [
+    {
+      "id": "golden_retriever",
+      "title": "충성 골든 리트리버형",
+      "shortTitle": "골든 리트리버",
+      "description": "답장 1초컷! 항상 밝고 긍정적인 에너지로 모두에게 사랑받는 당신. 카톡만 와도 반가워서 꼬리를 흔드는 것 같은 당신은 관계의 비타민입니다.",
+      "image": "assets/images/result_golden.png",
+      "primaryTags": ["responsive", "eager", "loyal", "friendly"],
+      "requiredScore": 15,
+      "traits": [
+        "답장 속도 = 빛의 속도",
+        "이모티콘 부자",
+        "모두의 친구",
+        "긍정 에너지 뿜뿜"
+      ],
+      "shareMessage": "나는 카톡계의 골든 리트리버! 🐕 1초 답장으로 당신을 행복하게 해드립니다"
+    },
+    {
+      "id": "independent_cat",
+      "title": "도도한 고양이형",
+      "shortTitle": "고양이",
+      "description": "내 맘대로 답장하는 자유로운 영혼! 읽씹도 당당하게, 하고 싶을 때만 대화하는 당신. 그런데도 사람들이 당신에게 끌리는 이유가 있죠.",
+      "image": "assets/images/result_cat.png",
+      "primaryTags": ["independent", "selective", "cool", "private"],
+      "requiredScore": 14,
+      "traits": [
+        "읽씹 마스터",
+        "선택적 관심",
+        "미스터리한 매력",
+        "혼자만의 시간 중요"
+      ],
+      "shareMessage": "나는 카톡계의 고양이! 🐈 내가 답장하고 싶을 때 답장합니다"
+    },
+    {
+      "id": "leader_mc",
+      "title": "분위기 메이커 MC형",
+      "shortTitle": "MC형",
+      "description": "단톡방의 중심! 대화가 끊기지 않게 이끌어가는 당신. 적절한 타이밍에 적절한 멘트로 모두를 즐겁게 만드는 관계의 윤활유입니다.",
+      "image": "assets/images/result_mc.png",
+      "primaryTags": ["leader", "energetic", "social", "expressive"],
+      "requiredScore": 13,
+      "traits": [
+        "단톡방 진행자",
+        "드립력 만렙",
+        "분위기 메이커",
+        "정보통"
+      ],
+      "shareMessage": "나는 카톡계의 유재석! 🎤 단톡방을 내가 살린다"
+    },
+    {
+      "id": "harmonizer_peacemaker",
+      "title": "평화주의 힐러형",
+      "shortTitle": "힐러",
+      "description": "모두의 마음을 편안하게 만드는 당신. 적절한 리액션과 따뜻한 한마디로 관계를 부드럽게 이어가는 소통의 달인입니다.",
+      "image": "assets/images/result_healer.png",
+      "primaryTags": ["supportive", "harmonizer", "caring", "thoughtful"],
+      "requiredScore": 12,
+      "traits": [
+        "공감 능력 만렙",
+        "이모티콘 리액션 장인",
+        "갈등 조정자",
+        "따뜻한 한마디"
+      ],
+      "shareMessage": "나는 카톡계의 힐러! 💚 당신의 마음을 편안하게 해드립니다"
+    },
+    {
+      "id": "efficient_secretary",
+      "title": "효율적인 비서형",
+      "shortTitle": "비서형",
+      "description": "카톡도 체계적으로! 중요도에 따라 우선순위를 정하고, 깔끔하게 정리하는 당신. 불필요한 대화는 과감히 스킵하는 프로페셔널입니다.",
+      "image": "assets/images/result_secretary.png",
+      "primaryTags": ["organized", "efficient", "prioritizing", "practical"],
+      "requiredScore": 11,
+      "traits": [
+        "채팅방 폴더 정리",
+        "중요 대화 별표",
+        "공지사항 담당",
+        "시간 관리 전문"
+      ],
+      "shareMessage": "나는 카톡계의 비서! 📊 체계적인 소통을 추구합니다"
+    },
+    {
+      "id": "mysterious_observer",
+      "title": "관찰자 올빼미형",
+      "shortTitle": "올빼미",
+      "description": "조용히 지켜보다가 핵심을 찌르는 한마디! 많이 말하지 않지만 있는 듯 없는 듯 존재감을 드러내는 당신. 당신의 한마디는 언제나 임팩트가 있습니다.",
+      "image": "assets/images/result_owl.png",
+      "primaryTags": ["observer", "minimalist", "deep", "witty"],
+      "requiredScore": 10,
+      "traits": [
+        "잠수 전문가",
+        "핵심만 콕",
+        "새벽 활동",
+        "의외의 존재감"
+      ],
+      "shareMessage": "나는 카톡계의 올빼미! 🦉 조용히 지켜보다 한 방 날립니다"
+    }
+  ],
+  
+  "tagDefinitions": {
+    "responsive": "즉각반응",
+    "eager": "열정적",
+    "loyal": "충성스러운",
+    "selective": "선택적",
+    "independent": "독립적",
+    "organized": "체계적",
+    "efficient": "효율적",
+    "prioritizing": "우선순위",
+    "leader": "리더십",
+    "energetic": "활발한",
+    "social": "사교적",
+    "supportive": "지지하는",
+    "harmonizer": "조화로운",
+    "observer": "관찰자",
+    "expressive": "표현력",
+    "open": "개방적",
+    "enthusiastic": "열정적",
+    "friendly": "친근한",
+    "trendy": "트렌디한",
+    "generous": "너그러운",
+    "minimalist": "미니멀",
+    "reserved": "내성적",
+    "witty": "재치있는",
+    "creative": "창의적",
+    "private": "사적인",
+    "thoughtful": "사려깊은",
+    "deep": "깊이있는",
+    "playful": "장난기",
+    "humorous": "유머러스",
+    "sensitive": "민감한",
+    "caring": "배려심",
+    "anxious": "걱정많은",
+    "cool": "쿨한",
+    "matching": "맞추는",
+    "adaptive": "적응력",
+    "positive": "긍정적",
+    "neat": "깔끔한",
+    "relaxed": "여유로운",
+    "practical": "실용적",
+    "boundary": "경계설정"
+  }
+}
